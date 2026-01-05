@@ -1,5 +1,7 @@
 # MountOraWin Website
 
+## Hi there 👋
+
 A modern, responsive website for MountOraWin with login and signup functionality.
 
 ## Features
@@ -30,4 +32,3 @@ A modern, responsive website for MountOraWin with login and signup functionality
 ## License
 
 © 2026 MountOraWin. All rights reserved.
-
